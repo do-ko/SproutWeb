@@ -37,7 +37,7 @@ jobs:
 
     env:
       DATABASE_URL: jdbc:postgresql://localhost:5432/sprout_test
-      DATABASE_USERNAME: test
+      DATABASE_LOGIN: test
       DATABASE_PASSWORD: test
       ENCRYPTION_KEY : testing_enc_key
 
