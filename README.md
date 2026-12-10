@@ -42,3 +42,19 @@ to start backend navigate to **sprout** directory and run following command:
 ```
 ./mvnw spring-boot:run
 ```
+
+# Code Quality
+This application is verified with 3 different code quality checkers.
+To run all checkers use:
+```
+./mvnw clean verify
+```
+## Checkstyle
+To run a checkstyle check use following command:
+```
+./mvnw checkstyle:checkstyle
+```
+To run a prepared script which also opens a website with a report run:
+```
+checkstyle-report.bat
+```
