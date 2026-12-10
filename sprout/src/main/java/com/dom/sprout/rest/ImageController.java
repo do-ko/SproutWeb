@@ -61,6 +61,8 @@ public class ImageController {
           "sprout\\src\\main\\resources\\static\\" + fileName + "." + fileData[fileData.length - 1];
       Files.copy(file.getInputStream(), get(pathToImg), StandardCopyOption.REPLACE_EXISTING);
       return "success";
-    } else return "failure";
+    } else {
+      return "failure";
+    }
   }
 }

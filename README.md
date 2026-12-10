@@ -76,3 +76,13 @@ To run a prepared script which also opens a website with a report run:
 ```
 spotbugs-report.bat
 ```
+
+## JaCoCo
+To run static analysis and generate report:
+```
+.\mvnw clean test jacoco:report
+```
+To run a prepared script which also opens a website with a report run:
+```
+jacoco-report.bat
+```
