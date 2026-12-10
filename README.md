@@ -58,3 +58,21 @@ To run a prepared script which also opens a website with a report run:
 ```
 checkstyle-report.bat
 ```
+
+## Spotbugs
+Spotbugs analyses complied code, therefore before running checks first run:
+```
+./mvnw clean compile
+```
+To run static analysis and generate an XML report:
+```
+./mvnw spotbugs:spotbugs
+```
+To open spotbugs gui:
+```
+./mvnw spotbugs:gui
+```
+To run a prepared script which also opens a website with a report run:
+```
+spotbugs-report.bat
+```

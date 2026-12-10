@@ -54,10 +54,13 @@ public class ImageController {
   @PostMapping("/upload/{fileName}")
   public String uploadImage(@RequestParam("file") MultipartFile file, @PathVariable String fileName)
       throws Exception {
-    String[] fileData = file.getOriginalFilename().split("\\.");
-    String pathToImg =
-        "sprout\\src\\main\\resources\\static\\" + fileName + "." + fileData[fileData.length - 1];
-    Files.copy(file.getInputStream(), get(pathToImg), StandardCopyOption.REPLACE_EXISTING);
-    return "success";
+    String originalFilename = file.getOriginalFilename();
+    if (originalFilename != null) {
+      String[] fileData = originalFilename.split("\\.");
+      String pathToImg =
+          "sprout\\src\\main\\resources\\static\\" + fileName + "." + fileData[fileData.length - 1];
+      Files.copy(file.getInputStream(), get(pathToImg), StandardCopyOption.REPLACE_EXISTING);
+      return "success";
+    } else return "failure";
   }
 }
