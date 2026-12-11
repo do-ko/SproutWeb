@@ -1,7 +1,7 @@
 package com.dom.sprout.rest;
 
 import com.dom.sprout.dto.CartResponse;
-import com.dom.sprout.entity.User;
+import com.dom.sprout.entity.user.User;
 import com.dom.sprout.service.CartService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;

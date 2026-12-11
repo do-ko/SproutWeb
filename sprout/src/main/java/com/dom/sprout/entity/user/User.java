@@ -1,5 +1,6 @@
-package com.dom.sprout.entity;
+package com.dom.sprout.entity.user;
 
+import com.dom.sprout.entity.Role;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;

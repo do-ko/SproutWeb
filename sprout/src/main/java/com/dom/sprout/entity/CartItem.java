@@ -1,5 +1,6 @@
 package com.dom.sprout.entity;
 
+import com.dom.sprout.entity.user.User;
 import jakarta.persistence.Column;
 import jakarta.persistence.EmbeddedId;
 import jakarta.persistence.Entity;

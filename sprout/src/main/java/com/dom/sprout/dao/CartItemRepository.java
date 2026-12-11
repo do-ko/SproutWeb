@@ -2,7 +2,7 @@ package com.dom.sprout.dao;
 
 import com.dom.sprout.entity.CartItem;
 import com.dom.sprout.entity.CartItemId;
-import com.dom.sprout.entity.User;
+import com.dom.sprout.entity.user.User;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

@@ -14,7 +14,7 @@ import com.dom.sprout.auth.RegisterRequest;
 import com.dom.sprout.config.JwtService;
 import com.dom.sprout.dao.UserRepository;
 import com.dom.sprout.entity.Role;
-import com.dom.sprout.entity.User;
+import com.dom.sprout.entity.user.User;
 import java.util.NoSuchElementException;
 import java.util.Optional;
 import org.junit.jupiter.api.BeforeEach;

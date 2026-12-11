@@ -3,7 +3,7 @@ package com.dom.sprout.auth;
 import com.dom.sprout.config.JwtService;
 import com.dom.sprout.dao.UserRepository;
 import com.dom.sprout.entity.Role;
-import com.dom.sprout.entity.User;
+import com.dom.sprout.entity.user.User;
 import java.util.NoSuchElementException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;

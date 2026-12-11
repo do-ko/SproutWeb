@@ -7,7 +7,7 @@ import com.dom.sprout.dto.CartResponse;
 import com.dom.sprout.entity.CartItem;
 import com.dom.sprout.entity.CartItemId;
 import com.dom.sprout.entity.Item;
-import com.dom.sprout.entity.User;
+import com.dom.sprout.entity.user.User;
 import jakarta.transaction.Transactional;
 import java.util.List;
 import java.util.NoSuchElementException;
