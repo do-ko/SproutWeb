@@ -42,3 +42,47 @@ to start backend navigate to **sprout** directory and run following command:
 ```
 ./mvnw spring-boot:run
 ```
+
+# Code Quality
+This application is verified with 3 different code quality checkers.
+To run all checkers use:
+```
+./mvnw clean verify
+```
+## Checkstyle
+To run a checkstyle check use following command:
+```
+./mvnw checkstyle:checkstyle
+```
+To run a prepared script which also opens a website with a report run:
+```
+checkstyle-report.bat
+```
+
+## Spotbugs
+Spotbugs analyses complied code, therefore before running checks first run:
+```
+./mvnw clean compile
+```
+To run static analysis and generate an XML report:
+```
+./mvnw spotbugs:spotbugs
+```
+To open spotbugs gui:
+```
+./mvnw spotbugs:gui
+```
+To run a prepared script which also opens a website with a report run:
+```
+spotbugs-report.bat
+```
+
+## JaCoCo
+To run static analysis and generate report:
+```
+.\mvnw clean test jacoco:report
+```
+To run a prepared script which also opens a website with a report run:
+```
+jacoco-report.bat
+```
